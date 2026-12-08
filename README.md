@@ -35,6 +35,7 @@ This document contains guides that *I* defined and follow when building things.
  - [Quotes](#quotes-speech_balloon)
  - [Comments](#comments-notes)
  - [Project naming](#project-naming)
+ - [Linting](#linting-mag)
 
 ## Variable declarations :pencil:
 
@@ -394,6 +395,16 @@ I use the [`blah` tool](https://github.com/IonicaBizau/blah) to generate documen
 $ npm install -g blah
 $ blah --readme
 $ blah --docs some-file.js
+```
+
+## Linting :mag:
+
+
+I use [ESLint](https://eslint.org) to check the code. The configuration I use is in the [`eslint.config.mjs`](eslint.config.mjs) file in this repository. Copy it in the root of your project and install the dependencies:
+
+```sh
+$ npm install --save-dev eslint @eslint/js @stylistic/eslint-plugin eslint-plugin-jsdoc globals
+$ npx eslint .
 ```
 
 ## Project naming

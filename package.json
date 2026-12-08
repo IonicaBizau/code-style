@@ -4,7 +4,8 @@
   "description": "Or how I build things.",
   "main": "lib/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint ."
   },
   "repository": {
     "type": "git",
@@ -21,6 +22,13 @@
     "url": "https://github.com/IonicaBizau/code-style/issues"
   },
   "homepage": "https://github.com/IonicaBizau/code-style#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@stylistic/eslint-plugin": "^5.10.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-jsdoc": "^62.9.0",
+    "globals": "^17.14.0"
+  },
   "blah": {
     "title": ":book: Ionică Bizău's Code Style :heart:",
     "show_description": false,
@@ -61,7 +69,8 @@
           "[Binary and Ternary operators](#binary-and-ternary-operators)",
           "[Quotes](#quotes-speech_balloon)",
           "[Comments](#comments-notes)",
-          "[Project naming](#project-naming)"
+          "[Project naming](#project-naming)",
+          "[Linting](#linting-mag)"
         ]
       },
       {
@@ -524,6 +533,21 @@
             "$ npm install -g blah",
             "$ blah --readme",
             "$ blah --docs some-file.js"
+          ]
+        }
+      },
+      {
+        "h2": "Linting :mag:"
+      },
+      {
+        "p": "I use [ESLint](https://eslint.org) to check the code. The configuration I use is in the [`eslint.config.mjs`](eslint.config.mjs) file in this repository. Copy it in the root of your project and install the dependencies:"
+      },
+      {
+        "code": {
+          "language": "sh",
+          "content": [
+            "$ npm install --save-dev eslint @eslint/js @stylistic/eslint-plugin eslint-plugin-jsdoc globals",
+            "$ npx eslint ."
           ]
         }
       },
