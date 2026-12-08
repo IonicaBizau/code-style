@@ -417,6 +417,16 @@ I use [`name-it`](https://github.com/IonicaBizau/name-it) to generate project na
 
 I :sparkling_heart: open-source! I prefer the MIT license.
 
+## :cloud: Installation
+
+```sh
+# Using npm
+npm install --save ionicabizau-code-style
+
+# Using yarn
+yarn add ionicabizau-code-style
+```
+
 ## :question: Get Help
 
 There are a few ways to get help:
